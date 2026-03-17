@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voter's Verification</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" crossorigin="anonymous"></script>
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
+
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="col-md-6">
+            <h1 class="text-center">Voter's Verification</h1>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" min="1"><br><br>
+
+            <div class="container-fluid" id="status">
+            <label>Status:</label>
+            <input type="text" id="status" name="status" readonly>
+            </div><br>
+
+            <center>
+                <button type="button" class="btn btn-primary" id="status" onclick="checkStatus()">Verify Age</button>
+                <button type="button" class="btn btn-warning" onclick="window.location.reload()">Refresh</button>
+            </center><br>
+
+            <hr>
+
+            <h1 class="text-center">Verify Grade </h1>
+
+            <label for="grade">Grade:</label>
+            <input type="number" id="grade" name="grade" min="0" max="100"><br><br>
+
+            <center>
+                <button type="button" class="btn btn-primary" id="gradestatus" onclick="checkGrade()">Verify Grade</button>
+                <button type="button" class="btn btn-warning" onclick="window.location.reload()">Refresh</button>
+            </center>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
